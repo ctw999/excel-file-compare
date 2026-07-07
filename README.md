@@ -51,6 +51,18 @@ Windows 安装包位置：
 src-tauri\target\release\bundle
 ```
 
+在 macOS 上交叉打 Windows NSIS 安装包时，需要先安装 `cargo-xwin`、`nsis` 和 `llvm`，然后执行：
+
+```bash
+npm run package:win:cross
+```
+
+交叉打包产物位置：
+
+```text
+src-tauri/target/x86_64-pc-windows-msvc/release/bundle/nsis
+```
+
 ## 无打包构建产物
 
 ```text

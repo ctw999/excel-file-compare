@@ -9,7 +9,8 @@
     "preview": "vite preview --host 127.0.0.1 --port 1420",
     "tauri": "tauri",
     "package:mac": "tauri build --target universal-apple-darwin",
-    "package:win": "powershell -ExecutionPolicy Bypass -File ./scripts/build-windows.ps1"
+    "package:win": "powershell -ExecutionPolicy Bypass -File ./scripts/build-windows.ps1",
+    "package:win:cross": "PATH=\"/opt/homebrew/opt/llvm/bin:$PATH\" tauri build --runner cargo-xwin --target x86_64-pc-windows-msvc --bundles nsis"
   },
   "dependencies": {
     "@element-plus/icons-vue": "^2.3.2",
